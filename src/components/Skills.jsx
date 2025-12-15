@@ -8,20 +8,55 @@ const Skills = () => {
 
   const skillCategories = [
     {
-      title: 'Programming Languages',
-      skills: ['Python', 'Java', 'JavaScript', 'SQL']
+      title: 'Customer Experience & CX Ops',
+      skills: [
+        'Customer Experience',
+        'Retention Strategies',
+        'Customer Relationship Management (CRM)',
+        'Business Process',
+        'Business Requirements',
+        'Business Insights',
+        'Growth Strategies'
+      ]
     },
     {
-      title: 'Backend Development',
-      skills: ['Django (DRF)', 'Spring Boot', 'REST APIs', 'API Debugging', 'JWT / Sessions']
+      title: 'Product Management & Strategy',
+      skills: [
+        'Product Management',
+        'Product Requirements',
+        'User Stories',
+        'Product Lifecycle Management',
+        'New Product Development',
+        'Go-to-Market Strategy',
+        'Business-to-Business (B2B)',
+        'Strategy'
+      ]
     },
     {
-      title: 'Frontend Development',
-      skills: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'React.js']
+      title: 'Program & Project Management',
+      skills: [
+        'Program Management',
+        'PMO / Project Management Office',
+        'Project Management',
+        'Project Delivery',
+        'Project Documentation',
+        'Requirements Gathering',
+        'Cross-functional Coordination',
+        'Data-driven Decision Making'
+      ]
     },
     {
-      title: 'Database & Tools',
-      skills: ['MySQL', 'SQLite', 'Query Optimization', 'Git & GitHub', 'Postman', 'VSCode']
+      title: 'Tools, Analytics & UX',
+      skills: [
+        'Dashboards',
+        'Marketing Analytics',
+        'User Experience (UX)',
+        'Agile & Waterfall Methodologies',
+        'Agile Development',
+        'Jira',
+        'Figma',
+        'Microsoft Excel'
+      ]
     }
   ]
 

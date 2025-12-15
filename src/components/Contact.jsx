@@ -49,22 +49,22 @@ const Contact = () => {
               </p>
               <div className="space-y-4">
                 <a
-                  href="mailto:santhoshckm2001@gmail.com"
+                  href="mailto:riyaz.mohamad.17@gmail.com"
                   className="flex items-center gap-2 sm:gap-3 text-gray-700 dark:text-gray-300 hover:text-[#00d4ff] transition-colors text-xs sm:text-sm break-all"
                 >
                   <Mail className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
-                  <span className="break-all">santhoshckm2001@gmail.com</span>
+                  <span className="break-all">riyaz.mohamad.17@gmail.com</span>
                 </a>
                 <a
-                  href="tel:+918431194176"
+                  href="tel:+918747037097"
                   className="flex items-center gap-2 sm:gap-3 text-gray-700 dark:text-gray-300 hover:text-[#00d4ff] transition-colors text-xs sm:text-sm"
                 >
                   <span className="text-base sm:text-lg">📱</span>
-                  <span>+91 84311 94176</span>
+                  <span>+91 87470 37097</span>
                 </a>
                 <motion.a
-                  href="/SanthoshResume1%20(1).pdf"
-                  download="Santhosh_C_Resume.pdf"
+                  href="/Riyaz_PM_Resume.pdf"
+                  download="Riyaz_PM_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.02, x: 2 }}
@@ -90,7 +90,7 @@ const Contact = () => {
                 <Github className="w-5 h-5 sm:w-6 sm:h-6 text-gray-900 dark:text-white" />
               </motion.a>
               <motion.a
-                href="https://www.linkedin.com/in/santhosh-c-a63690193/"
+                href="https://www.linkedin.com/in/riyazmohamad/"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.1, y: -2 }}

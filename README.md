@@ -1,6 +1,6 @@
-# Santhuportpolioo
+# Riyaz Mohamad – CX & Operations Portfolio
 
-Premium Apple-Inspired Portfolio
+Premium Apple-Inspired Portfolio for a Senior Support & Program Manager in health-tech and mobility
 
 A premium, Apple-inspired developer portfolio built with React, Tailwind CSS, and Framer Motion. Features a luxury dark mode design, smooth animations, custom cursor, and command palette.
 
@@ -62,3 +62,4 @@ npm run build
 
 Edit the components in `src/components/` to customize content, colors, and styling.
 
+# RiyazMohamed

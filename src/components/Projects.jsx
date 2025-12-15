@@ -9,34 +9,47 @@ const Projects = () => {
 
   const projects = [
     {
-      title: 'LMS - Learning Management System',
-      description: 'Complete LMS with student, course, and lecture management. Implemented JWT auth, role-based access, pagination, filters, and REST API endpoints.',
-      tech: ['Django', 'DRF', 'JWT', 'MySQL', 'REST APIs'],
-      image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=600&fit=crop',
-      live: 'https://lms-cwrq.vercel.app/',
-      github: 'https://github.com/santhu587/MyLearn'
-    },
-    {
-      title: 'E-Commerce Platform',
-      description: 'Developed product listing, cart, checkout, and order management APIs. Integrated middleware, serializers, query optimizations, and admin dashboards.',
-      tech: ['Django', 'DRF', 'MySQL', 'REST APIs', 'Query Optimization'],
-      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop',
+      title: 'Enhancing the Ride Experience – Rapido',
+      description:
+        'Concept feature for Rapido that lets customers choose bike types that match their needs (comfort bikes for elderly passengers, carrier bikes for luggage, utility bikes for groceries). Designed to improve ride comfort, align service with user preferences, and unlock a premium revenue stream.',
+      tech: [
+        'Product Management',
+        'Market & User Research',
+        'Wireframing',
+        'Workflow Design',
+        'Pricing & Monetization'
+      ],
+      image: 'https://images.unsplash.com/photo-1600359756097-1c5b1a30c3e1?w=800&h=600&fit=crop',
       live: '#',
       github: '#'
     },
     {
-      title: 'Order Management System (OMS)',
-      description: 'Debugged order lifecycle issues using API testing (Postman) and log analysis. Performed UAT for new releases and created Python scripts to validate orders.',
-      tech: ['Python', 'Postman', 'API Testing', 'Automation'],
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop',
+      title: 'SAID – Smart Address Identity Code (Verified Address API)',
+      description:
+        'Location-based address identity system to improve last-mile delivery accuracy for Indian e-commerce and logistics. Users create a unique alphanumeric SAID tied to exact address, geolocation, and landmark photos. Designed as an API product with ₹0.75/call monetization, enabling ~40% reduction in delivery errors during MVP testing.',
+      tech: [
+        'API Product',
+        'New Product Development',
+        'PRD & Roadmapping',
+        'Revenue Model',
+        'UX & Data Design'
+      ],
+      image: 'https://images.unsplash.com/photo-1546527868-ccb7ee7dfa6a?w=800&h=600&fit=crop',
       live: '#',
       github: '#'
     },
     {
-      title: 'Appointment Scheduler (Emedic)',
-      description: 'Troubleshot slot booking, PN assignment, and routing logic using APIs + Kibana logs. Supported scheduler release testing and built automation scripts.',
-      tech: ['Python', 'API Debugging', 'Kibana', 'Automation'],
-      image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=800&h=600&fit=crop',
+      title: 'Smart Invoicing Experience – Vyapar App',
+      description:
+        'Redesigned invoice creation flow for Vyapar, a business accounting app for SMBs. Introduced voice-to-text item entry, AI-powered suggestions based on history, and a rewards-based completion system—reducing invoice creation time by ~40% in usability tests and making invoicing less tedious for busy merchants.',
+      tech: [
+        'Product Design',
+        'User Research',
+        'Data-informed UX',
+        'Workflow Optimization',
+        'Experimentation'
+      ],
+      image: 'https://images.unsplash.com/photo-1554224155-3a58922a22c3?w=800&h=600&fit=crop',
       live: '#',
       github: '#'
     }
@@ -85,6 +98,10 @@ const Projects = () => {
                   className="w-full h-full object-cover"
                   whileHover={{ scale: 1.1 }}
                   transition={{ duration: 0.5 }}
+                  onError={(e) => {
+                    e.target.onerror = null
+                    e.target.src = '/photo.png'
+                  }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
                 <div className="absolute bottom-4 left-4 right-4 flex gap-2">

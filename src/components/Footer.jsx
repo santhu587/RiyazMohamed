@@ -12,7 +12,7 @@ const Footer = () => {
           className="text-center"
         >
           <p className="text-gray-600 dark:text-gray-500 text-sm">
-            © {new Date().getFullYear()} All rights reserved. Built with passion and precision.
+            © {new Date().getFullYear()} All rights reserved. Built with passion and precision. Developed by team Sansa.
           </p>
         </motion.div>
       </div>

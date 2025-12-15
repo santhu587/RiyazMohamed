@@ -10,48 +10,77 @@ const Experience = () => {
   const experiences = [
     {
       company: 'OrangeHealth Labs',
-      position: 'Product Support Engineer',
-      period: 'Jan 2025 – Present',
+      position: 'Senior Support Executive',
+      period: '2023 – Present · 2 yrs',
       website: 'https://www.orangehealth.in/',
       logo: 'https://www.orangehealth.in/static/images/orange-health-logo.png',
       achievements: [
-        'Cut manual validation effort by nearly 40% through lightweight automation',
-        'Increased issue traceability by creating small repeatable Postman collections',
-        'Reported and helped resolve 20+ recurring issues by providing detailed reproduction steps'
+        'Improved support quality and resolution speed across diagnostics operations',
       ],
       responsibilities: [
-        'Supported internal platforms such as OMS, Emedic Scheduler, and Locus, identifying workflow issues and validating fixes',
-        'Performed hands-on API debugging using Postman, checked payload structures, and verified routing and scheduling behaviour',
-        'Used Python scripts to automate routine data checks and small API validation tasks',
-        'Reproduced production issues in staging, shared clear logs, and helped shorten turnaround time during peak operations'
-      ],
-      projects: [
-        {
-          name: 'Order Management System (OMS)',
-          details: 'Debugged order lifecycle issues using API testing (Postman) and log analysis. Performed UAT for new OMS releases and verified backend fixes. Created small Python scripts to validate orders and automate API checks.'
-        },
-        {
-          name: 'Appointment Scheduler (Emedic Scheduler)',
-          details: 'Troubleshot slot booking, PN assignment, and routing logic using APIs + Kibana logs. Supported scheduler release testing and raised detailed Jira bugs. Built simple automation scripts to test scheduler endpoints.'
-        }
-      ]
-    },
-    {
-      company: 'BudgetDevHub',
-      position: 'Full Stack Developer',
-      period: '2024 – 2025',
-      website: 'https://budgetdevhub.in/',
-      logo: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=200&h=200&fit=crop',
-      achievements: [],
-      responsibilities: [
-        'Worked on full-stack features using Java (Spring Boot) and Python (Django) for backend modules depending on project needs',
-        'Built and integrated REST APIs for user management, product workflows, and internal dashboards',
-        'Developed UI components using React.js, ensuring smooth API integrations and consistent frontend behaviour',
-        'Designed and optimized MySQL tables, improved query performance, and maintained application data integrity',
-        'Contributed to authentication flows (JWT), minor bug fixes, and collaborative development using Git and GitHub'
+        'Own end-to-end support for diagnostic bookings, sample collection, and report delivery across multiple cities',
+        'Handle escalations from customers, operations, phlebotomy teams, and partner clinics with clear, action-oriented communication',
+        'Work closely with product and operations teams to highlight recurring issues and close the loop with process or product fixes',
+        'Document edge cases, build playbooks, and train new support agents on tools, tone, and resolution workflows',
       ],
       projects: []
-    }
+    },
+    {
+      company: 'Stealth Health-Tech Startup (Orchard Healthcare)',
+      position: 'Program Manager I – Customer Experience & Operations',
+      period: 'Dec 2024 – Present · 1 yr+',
+      website: 'https://www.orangehealth.in/',
+      logo: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=200&h=200&fit=crop',
+      achievements: [
+        'Reduced diagnostic booking errors from 5% to <1% with a new prescription upload & verification flow',
+        'Improved sample collection success by 67% through address verification, alternate contact flows, and better field visibility',
+        'Eliminated 30–34% revenue leakage from invalid doctor referral claims via a digital consent validation system',
+        'Achieved 97% chat SLA adherence and cut ticket reopen rates below 6% after a 12-week support transformation program',
+        'Increased customer satisfaction by 23% by launching OTP-secured PDF and web-based report delivery',
+      ],
+      responsibilities: [
+        'Lead cross-functional programs across product, operations, logistics, marketing, and support to fix systemic CX issues',
+        'Own the full customer journey—from booking to collection, reporting, and post-service feedback—with clear SLAs and health metrics',
+        'Design and roll out new workflows, SOPs, and tooling to make frontline teams more effective and reduce manual errors',
+        'Partner with analytics and leadership to define success metrics, review weekly performance, and prioritise experiments',
+      ],
+      projects: []
+    },
+    {
+      company: 'Jobaaj.com',
+      position: 'Product Management Intern',
+      period: 'Oct 2023 – Jan 2024 · 4 mos',
+      website: 'https://www.jobaaj.com/',
+      logo: 'https://images.unsplash.com/photo-1553877522-43269d4ea984?w=200&h=200&fit=crop',
+      achievements: [
+        'Delivered a detailed PRD and UX flows for a new community platform MVP',
+      ],
+      responsibilities: [
+        'Conducted competitor research to identify gaps and opportunities for a large, diverse learner community',
+        'Created wireframes, mind maps, and product roadmaps aligned with business and user goals',
+        'Collaborated with design and engineering to clarify edge cases and prioritise features for launch',
+      ],
+      projects: []
+    },
+    {
+      company: 'Ola Electric',
+      position: 'Senior Associate – Program Management',
+      period: 'Dec 2021 – Jun 2023 · 1 yr 7 mos',
+      website: 'https://olaelectric.com/',
+      logo: 'https://images.unsplash.com/photo-1618005198919-d3d4b5a92eee?w=200&h=200&fit=crop',
+      achievements: [
+        'Retained 35% of at-risk orders, protecting ₹63 crore in revenue',
+        'Converted 60% of eligible customers to upgraded product versions',
+        'Saved ₹27,000,000 by resolving a complex FAME subsidy claim with a reluctant customer',
+      ],
+      responsibilities: [
+        'Built and led a high-performing retention team focused on cancellations, upgrades, and experience recovery',
+        'Designed and rolled out a \"hold\" feature in the Order Management System to reduce unnecessary registrations',
+        'Managed projects like 24-hour delivery, in-house EMI financing, and operations improvements to boost NPS and revenue',
+        'Monitored delivery TAT, finance ops, and claims workflows, driving corrective actions and continuous optimization',
+      ],
+      projects: []
+    },
   ]
 
   return (

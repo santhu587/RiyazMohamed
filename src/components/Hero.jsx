@@ -48,8 +48,8 @@ const Hero = ({ onScrollToProjects }) => {
               className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-[#00d4ff]/30 shadow-2xl shadow-[#00d4ff]/20"
             >
               <img
-                src="/Santhu.jpeg"
-                alt="Santhosh C"
+                src="/Riyaz.png"
+                alt="Riyaz Mohamad"
                 className="w-full h-full object-cover"
                 onError={(e) => {
                   e.target.src = 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop';
@@ -74,7 +74,7 @@ const Hero = ({ onScrollToProjects }) => {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.2 }}
           >
-            Software Engineer
+            Senior Support Executive · CX & Operations
           </motion.span>
         </motion.div>
 
@@ -84,9 +84,9 @@ const Hero = ({ onScrollToProjects }) => {
           transition={{ duration: 0.8, delay: 0.3 }}
           className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 md:mb-6 leading-tight font-display px-2"
         >
-          <span className="text-glow">Santhosh </span>
+          <span className="text-glow">Riyaz </span>
           <span className="bg-gradient-to-r from-white via-[#00d4ff] to-white bg-clip-text text-transparent">
-            C
+            Mohamad
           </span>
         </motion.h1>
 
@@ -96,7 +96,7 @@ const Hero = ({ onScrollToProjects }) => {
           transition={{ duration: 0.8, delay: 0.5 }}
           className="text-base sm:text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-8 md:mb-12 max-w-2xl mx-auto font-light px-4"
         >
-          A dedicated Software Engineer skilled in building scalable APIs, backend systems, and automation tools. Passionate about clean architecture, database design, and delivering reliable solutions.
+          Senior support and program leader focused on building reliable customer journeys across health-tech operations, support, logistics, and product. I help teams reduce errors, fix broken experiences, and scale processes without losing the human touch.
         </motion.p>
 
         <motion.div
@@ -132,8 +132,8 @@ const Hero = ({ onScrollToProjects }) => {
           </motion.button>
           
           <motion.a
-            href="/SanthoshResume1%20(1).pdf"
-            download="Santhosh_C_Resume.pdf"
+            href="/Riyaz_PM_Resume.pdf"
+            download="Riyaz_PM_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}
