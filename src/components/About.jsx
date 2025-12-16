@@ -36,12 +36,13 @@ const About = () => {
                 <div className="absolute inset-0 bg-gradient-to-r from-[#00d4ff] to-[#00f0ff] rounded-full blur-xl opacity-30" />
                 <motion.div
                   whileHover={{ scale: 1.05 }}
-                  className="relative w-24 h-24 sm:w-32 sm:h-32 rounded-full overflow-hidden border-2 border-[#00d4ff]/30 shadow-lg"
+                  className="relative w-24 h-24 sm:w-32 sm:h-32 rounded-full overflow-hidden border-[3px] border-[#00d4ff] ring-2 ring-[#00d4ff]/20 shadow-lg shadow-[#00d4ff]/20"
                 >
                   <img
                     src="/Riyaz.png"
                     alt="Riyaz Mohamad"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-center"
+                    style={{ transform: 'scale(1.1)' }}
                     onError={(e) => {
                       e.target.src = 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop';
                     }}
@@ -52,12 +53,10 @@ const About = () => {
             <h3 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-[#00d4ff] font-display text-center">About Me</h3>
             <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-3 sm:mb-4 text-sm sm:text-base">
               I'm Riyaz Mohamad, a Senior Support Executive and Program Lead working at the intersection of customer experience, operations, and product.
-              I specialise in fixing broken journeys, simplifying processes, and creating workflows that scale.
             </p>
             <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm sm:text-base">
               Over the last few years I've led cross-functional initiatives across health-tech and mobility, owning the end-to-end customer journey—from
-              first touchpoint to resolution and post-service feedback. My focus is on reducing friction, building trust, and turning complex,
-              messy operations into predictable, data-driven execution.
+              first touchpoint to resolution and post-service feedback. 
             </p>
           </motion.div>
 

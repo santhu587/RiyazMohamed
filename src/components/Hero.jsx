@@ -3,7 +3,7 @@ import { ArrowDown, Sparkles, Download } from 'lucide-react'
 
 const Hero = ({ onScrollToProjects }) => {
   return (
-    <section className="min-h-screen flex items-center justify-center relative overflow-hidden px-4">
+    <section className="min-h-screen flex items-center justify-center relative overflow-hidden px-4 pt-20 sm:pt-24">
       {/* Background gradient */}
       <div className="absolute inset-0 bg-gradient-to-br from-white via-gray-50 to-white dark:from-[#0a0a0a] dark:via-[#111111] dark:to-[#0a0a0a]" />
       
@@ -45,12 +45,13 @@ const Hero = ({ onScrollToProjects }) => {
             <div className="absolute inset-0 bg-gradient-to-r from-[#00d4ff] to-[#00f0ff] rounded-full blur-2xl opacity-50 animate-pulse" />
             <motion.div
               whileHover={{ scale: 1.05 }}
-              className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-[#00d4ff]/30 shadow-2xl shadow-[#00d4ff]/20"
+              className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-[#00d4ff] ring-4 ring-[#00d4ff]/20 shadow-2xl shadow-[#00d4ff]/30"
             >
               <img
                 src="/Riyaz.png"
                 alt="Riyaz Mohamad"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-center"
+                style={{ transform: 'scale(1.1)' }}
                 onError={(e) => {
                   e.target.src = 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop';
                 }}
